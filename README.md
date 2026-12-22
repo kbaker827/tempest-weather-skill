@@ -1,5 +1,7 @@
 # Tempest Weather Skill for OpenClaw
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Access real-time weather data from your Tempest WeatherFlow personal weather station.
 
 ## What is OpenClaw?
